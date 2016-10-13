@@ -1,1 +1,3 @@
-[[Capstone Blog|Capstone-Project-Blog]]
+[[Capstone Blog|Capstone-Project-Blog]]   
+[[iOS Documentation|iOS-docs]]   
+[[Android Documentation|android-docs]]
