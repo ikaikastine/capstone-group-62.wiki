@@ -1,1 +1,1 @@
-# CS461 Capstone Wiki
+[[Capstone Blog|Capstone-Project-Blog]]
