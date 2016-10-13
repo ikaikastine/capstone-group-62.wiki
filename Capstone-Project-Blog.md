@@ -6,4 +6,5 @@
 
 ##Updates from Max Dimm
 
-##Updates from Kevin Stine
+##Updates from Kevin Stine   
+[[Updates|ks-updates]]   
