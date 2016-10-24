@@ -9,3 +9,5 @@ This week we met with our client again to be introduced to their lead web develo
    
 
 ###Kevin Stine   
+
+This week we met with our client and got to meet their lead web developer. We picked his brain a bit to get a better idea of what he had in mind for the app, and how we could get access to some of their current resources. We got into talking about the actual deliverable and how we would be handing off the project and whether or not publishing the app would fall on us. This week I also took a look at some of the basics of developing for iOS using Swift. I started going through Apple's Swift Developer Tutorial to get a little more familiar with Xcode and Swift. Next week we'll be going through the requirements document and really hammer out the details of all the requirements we have on this project. 
