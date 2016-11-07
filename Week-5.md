@@ -6,3 +6,4 @@ This week we finished up our problem statement and began on our requirements doc
 
 
 ### Kevin Stine
+This week we finished up our problem statement and got that submitted based on what our client approved. I began going through a swift tutorial and have been looking into the basics for creating an application on iOS. This week we will be determining exactly what the client wants in terms of the application. Do they want two apps for both iOS and Android, or would they prefer an application for one platform in particular. 
