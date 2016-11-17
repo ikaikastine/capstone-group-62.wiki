@@ -2,6 +2,6 @@
 We focused heavily on the technology review this week. We didn't meet with our client as we didn't have any new material to go over with her quite yet. We met up just with our group and hashed out the different parts of our system that we need to researched. Once we figured out who was going to be working on each part, we each set out to start our individual research. I took on iOS development platform, iOS user interface organization, and integrating the e-bulletins. I'm fairly confident that each technology I chose will work well with our client, as I kept in mind the requirements and exactly what the client is expecting. This next week we will start working on the design document. 
 
 ##Max Dimm
-
+This week we are starting on our tech review which is gonna be a big project. We did not meet with our client because we did not have anything worth reviewing to go over with her yet. However we did meet as a group outside of class to go over what each of us was going to work on in the tech review. We started the process of writing but most of that will likely come down to this weekend and next week early on. I was assigned to talk about cross-platform development, sermon integration, and schedule integration.
 
 ##Kevin Stine  
