@@ -4,4 +4,5 @@ We focused heavily on the technology review this week. We didn't meet with our c
 ##Max Dimm
 This week we are starting on our tech review which is gonna be a big project. We did not meet with our client because we did not have anything worth reviewing to go over with her yet. However we did meet as a group outside of class to go over what each of us was going to work on in the tech review. We started the process of writing but most of that will likely come down to this weekend and next week early on. I was assigned to talk about cross-platform development, sermon integration, and schedule integration.
 
-##Kevin Stine  
+##Kevin Stine 
+This week we got working on our tech review and I spent most of the week researching and figuring out what other technologies were available for us to potentially use for our application. I focused mainly on the Android development platform, Android UI design, and integration with a giving platform. Researching and seeing what other technologies are available was really helpful to get a better idea of what options we have moving forward. Moving forward I'll be starting to get our design document setup so we can start figuring out exactly how we want to design our app. 
