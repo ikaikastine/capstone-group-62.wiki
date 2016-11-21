@@ -7,3 +7,5 @@
 [Week 6](https://github.com/ikaikastine/capstone-cs461/wiki/Week-6)
 
 [Week 7](https://github.com/ikaikastine/capstone-cs461/wiki/Week-7)
+
+[Week 8](https://github.com/ikaikastine/capstone-cs461/wiki/Week-8)
