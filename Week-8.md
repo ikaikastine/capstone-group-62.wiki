@@ -5,3 +5,4 @@ We finished and turned in our technology review this week. The next task is to w
 I got a bit of a late start on writing my part of the tech review. I spent most of the weekend and monday working on my pieces of it but was able to get my portion done in time. It took a bit longer then I expected as the amound of sections each part was fairly large. This week we will begin looking forward and running our tech review by our client. We also did not meet as we figured the whole meeting would just be reading through the 23 page doc. We decided just sending them the doc to read on their own would make more sense.
 
 ##Kevin Stine
+This week we wrapped up our tech review and got it turned in. I spent a lot of time looking into the Android UI design that we want to use and it was good to dive deeper into the layout that we want to use in our app. Next we have the design document which will require more detail and figuring out exactly how we want to implement our application.
