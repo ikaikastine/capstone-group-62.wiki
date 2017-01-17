@@ -4,3 +4,4 @@ During Winter break, I didn't accomplish nearly as much as I wished I had. I end
 ##Max Dimm
 
 ##Kevin Stine
+Over break I really didn't have much of an opportunity to dive deeper into App Development besides for just looking at some of the iOS documentation. I was able to setup a pretty basic app with multiple pages like we want for our application for Calvary Chapel. This will work pretty well as a foundation for building up the other aspects of the app, however there is a lot that we'll need to do in order to get this app fully functioning in the next few months. My next steps will be to dive deeper into looking at the documentation for the various APIs that we wish to use in order to bring in the functionality for the calendar or sermons. 
