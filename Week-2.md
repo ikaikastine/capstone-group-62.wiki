@@ -4,3 +4,4 @@ This week I focused heavily on learning Swift and Xcode. I wasn't able to work o
 ##Max Dimm
 
 ##Kevin Stine
+This week I focused more on getting familiar with iOS development and I continued to refine the basic framework of an app that I created earlier. I've mostly been adding small features and getting a feel for how everything is laid out in Xcode so that as we move forward I'll have a better grasp on the platform we're using. I will begin working on getting the events page setup with a table view that pulls from the Church's database and populates the table with the events as well as the dates.
