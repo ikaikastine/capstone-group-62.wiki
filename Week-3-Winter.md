@@ -1,5 +1,5 @@
 ##Courtney Bonn
-
+This week I worked on getting Calvary's logo on each page of our iOS App. It took a bit longer than I expected because even though it seems like an easy concept, you have to add constraints so that way it will be in the same position on every size iPhone. I received confirmation that our client is using Wordpress for their new website and that can have access to it's API. I've been busy doing a lot of research on using Wordpress API while waiting for the Wordpress access. Once we get access, we can use REST API and parse using JSON (this will obviously be separate from the XML parsing). 
 
 ##Max Dimm
 
