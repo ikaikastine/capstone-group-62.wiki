@@ -1,4 +1,5 @@
 ##Courtney Bonn
+This week was a busy week in regards to our project. I worked on the bulletin page on the iOS app and was able to successfully get a JSON parser up and running. The parser is currently getting data from a JSON dummy site because we still don't have access to the Wordpress API. Once we get the Wordpress API credentials, I should be able to just change some variables and the URL in the current code to point to the Wordpress site and should be able to print the data from the bulletin page. I also began the Android app. I got a simple app up and running with side bar navigation drawer that goes to each page we need. This took a lot of time and was more difficult than I expected. The Android studio interface itself is not as intuitive and user friendly as Xcode. We also began work on our Winter Progress Report and sent a first draft to our TA to make sure we are on the right track. Up next we need to focus on the Android app and get that quite a bit further. We plan on meeting with our client on Tuesday 2/7 to have them look at what we have so far and get some questions answered. 
 
 ##Max Dimm
 
