@@ -4,3 +4,4 @@ This week was a busy week in regards to our project. I worked on the bulletin pa
 ##Max Dimm
 
 ##Kevin Stine
+This week I mainly stayed focused on the events page which I've been working on. I spent a lot of time getting the UITableViews setup so that the events could be displayed in a table form. I got stuck a bit stuck on creating a class for the UITableView, so I began working on the implementation of parsing the XML data from CCB. Once we were able to get the username/password for connecting to the CCB Public API, I was able to write a quick python program which connected to the database and then parsed through the XML data. I then got started on implementing a similar program in swift which is what I'm currently working on now. Once I get the XMLParser to work in Swift, I'll focus on getting the class to work so I can pass the data from the XMLParser into the UILabels.
