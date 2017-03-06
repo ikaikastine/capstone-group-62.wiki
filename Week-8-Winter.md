@@ -1,4 +1,5 @@
 ##Courtney Bonn
+This week I finally received the information needed for the Wordpress API. I was able to enable the JSON API on WP and switch out the URL I was pulling JSON data from for the correct bulletin page. It took a little bit of finessing to figure out how to display the correct data from the JSON data though. Eventually, I was able to pull just the content and display it on the iOS app. However, I figured out that the CSS styling doesn't come over and the data displayed all of the HTML tags. After some further research, I found that if you display the data in a UIWebView, you can keep the CSS styling. So I was able to still parse the JSON data natively, rather than just loading the whole page in a web view, but I was also able to load the content I needed in a Web View so that way I can style it correctly. Currently, I still need to work on the CSS styling a little. It doesn't look exactly how it does on the church's website so I do want to put more work into and make it more consistent. My next step is also to work on the Android portion and get the bulletin page displayed on that application as well. 
 
 ##Max Dimm
 
