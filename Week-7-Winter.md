@@ -4,3 +4,4 @@ This week I focused on getting a JSON parser up and running on the Android app. 
 ##Max Dimm
 
 ##Kevin Stine
+This week I mainly focused on continuing my development on the XMLParser section of the events page. I was able to get the basic framework completed that would parse through some sample XML data and display the names of food in the label. It took a while to get this basic functionality up, but after trying to connect with the CCB API through making an URL call, I was getting error messages saying that the data stream could not be read. It looks like I've got some debugging to do to get the URL connection to work properly. 
