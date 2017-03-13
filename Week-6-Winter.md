@@ -4,3 +4,4 @@ This week we focused on writing our progress report and recording our presentati
 ##Max Dimm
 
 ##Kevin Stine
+This week we focused mainly on our progress report and the recording for our presentation. As I was able to get the Events table view page to work, I mostly cleaned up a few things on my code which allowed me to display test data for the various labels that I have for the event name, day and month. Next I will be working on getting the XMLParser working since now that I can display data, I just need to parse the correct data from the CCB API. 
