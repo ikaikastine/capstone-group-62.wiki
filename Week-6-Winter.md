@@ -1,8 +1,8 @@
-##Courtney Bonn
+## Courtney Bonn
 This week we focused on writing our progress report and recording our presentation. Our apps are not exactly where we wanted them to be for the alpha release so we spent some time getting them a little further before we finished our presentation. I worked more on the Android app and added a home page fragment and then added that page to the navigation. My next step is to get a JSON parser working on the Android app. We are still waiting for Wordpress credentials so I'm still not able to pull the correct data to the bulletin page. 
 
-##Max Dimm
+## Max Dimm
 I was able to put aside most of my other work to put time into the presentation this week. I was able to write about 800 words on my experience and record voice over for the first 7 or so slides. I pushed any changes I had made to the app so that when courtney and kevin did their recordings of the app demonstration that they would see any changes that I had made up through this week. I need to work on implementing a few bits of functionality to the app that will increase usability.
 
-##Kevin Stine
+## Kevin Stine
 This week we focused mainly on our progress report and the recording for our presentation. As I was able to get the Events table view page to work, I mostly cleaned up a few things on my code which allowed me to display test data for the various labels that I have for the event name, day and month. Next I will be working on getting the XMLParser working since now that I can display data, I just need to parse the correct data from the CCB API. 
