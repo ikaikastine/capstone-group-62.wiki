@@ -5,6 +5,6 @@ After I finished the bulletin page, I decided to begin working on the donations 
 
  Right now I have a few things I’m struggling with that I haven’t found the answer for. 1) The bulletin page loads very slowly. The header image and the title of the page loads immediately, but there’s a slight delay while the JSON is parsing before the actual content is loaded. The functionality is correct though, so this will be something I focus on a little later. 2) When removing the header and footer from the donation page, the entire donation page loads for a split second and then reloads without the header and footer. In other words, the user can see the header for just a second while it reloads without it. I am not sure how to handle this but again, the functionality is there so this isn’t something I’m super concerned about. 3) I’m worried about finishing our Android app. The iOS app is much further along. Currently, only the bulletin and donation page is finished--the Events page and the Message page aren't done yet. Because we’re only a couple weeks away from the end of the term, I’m nervous that we won’t be able to finish this app.
 
-**Max Dimm**
+## Max Dimm
 
-**Kevin Stine**
+## Kevin Stine
