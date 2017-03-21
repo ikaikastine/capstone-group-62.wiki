@@ -1,8 +1,8 @@
-##Courtney Bonn
+## Courtney Bonn
 During Winter break, I didn't accomplish nearly as much as I wished I had. I ended up being very busy with work and family obligations and wasn't able to work on this project. I have started looking in to Android Studio as I am using it for another class so this will be beneficial for our project. My goal within the next week is to finish up the Swift tutorial so we can get going on our project. Kevin set up the skeleton of our iOS app and we verified we were all able to pull it from Git and run it. I've also touched base with our client. We've agreed that we don't have any reason to meet thus far and will put our first meeting off a few weeks until we have something to present.
 
-##Max Dimm
+## Max Dimm
 Over the  break I really only downloaded x-code and experemented with it without much real purpose. I looked up a few guides but knowledge did not really stick. The first week I spent my time downloading getkraken on my macbook and downloaded Kevins skeleton. We did not meet with our client because we didnt really have much to go over with her but we plan to do so in the next week or two I think. My goals for next week are to start looking over some of the swift guides online and start learning the language.
 
-##Kevin Stine
+## Kevin Stine
 Over break I really didn't have much of an opportunity to dive deeper into App Development besides for just looking at some of the iOS documentation. I was able to setup a pretty basic app with multiple pages like we want for our application for Calvary Chapel. This will work pretty well as a foundation for building up the other aspects of the app, however there is a lot that we'll need to do in order to get this app fully functioning in the next few months. My next steps will be to dive deeper into looking at the documentation for the various APIs that we wish to use in order to bring in the functionality for the calendar or sermons. 
