@@ -13,3 +13,7 @@
 [Week 7](https://github.com/ikaikastine/capstone-cs461/wiki/Week-7-Winter)
 
 [Week 8](https://github.com/ikaikastine/capstone-cs461/wiki/Week-8-Winter)
+
+[Week 9](https://github.com/ikaikastine/capstone-cs461/wiki/Week-9-Winter)
+
+[Week 10](https://github.com/ikaikastine/capstone-cs461/wiki/Week-10-Winter)
