@@ -1,8 +1,8 @@
-##Courtney Bonn
+## Courtney Bonn
 This week I focused on getting a JSON parser up and running on the Android app. It was frustrating at first, but after a few hours I was able to successfully get it working. At this point, it's still pulling placeholder data because I still don't have the Wordpress credentials I need in order to access the API. On the iOS app, I changed the JSON data that was printing to the screen to see if I was able to grab other JSON data. I didn't work on the project nearly as much as I wanted to this week due to being busy with other schoolwork. Next week I'm hoping I get the wordpress information I need and then I can make some headway on that. 
 
-##Max Dimm
+## Max Dimm
 I worked on adding buttons to change the video for past sermons as opposed to leaving the video player constantly on the live feed from livestream. I think I have a method for doing what I wanna do ready, but just havnt implemented it yet. I expect by the end of this next week I will have it done and be working on implementing the donations page for the IOS app. We met with Vee and gave him a status update, he said we were perhaps a little behind schedule but not so badly that we need to panic. We just need to keep steady forward progress at this point.
 
-##Kevin Stine
+## Kevin Stine
 This week I mainly focused on continuing my development on the XMLParser section of the events page. I was able to get the basic framework completed that would parse through some sample XML data and display the names of food in the label. It took a while to get this basic functionality up, but after trying to connect with the CCB API through making an URL call, I was getting error messages saying that the data stream could not be read. It looks like I've got some debugging to do to get the URL connection to work properly. 
