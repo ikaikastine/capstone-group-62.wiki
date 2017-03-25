@@ -11,3 +11,4 @@ After seeing how calvary updated their website, I decided I didnt like my implem
 I need to start making moves towards implementing the sermons page on the android app. I havnt been contributing in that area at all which is not good. Worst case scenerio I would like to have my IOS portion done or basically done by spring break so that I can put that behind me and work on the android app full time spring term.
 
 ## Kevin Stine
+After finding out the issue with the username for our XML parser, we contacted our client to see if she could update our username. It took a few days to get the username updated, and when I tried connecting I was getting a different error message saying invalid credentials. It looks like the client may have updated the username, however they didn't update the admin once which prevented me from connecting. Once we get the new updated admin username I should be able to finish up the iOS events page. 
