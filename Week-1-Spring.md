@@ -1,4 +1,5 @@
 ## Courtney Bonn
+This week is our first week back after Spring break. I didn't work on the project during Spring break. This week we met with Vee and gave him the summary of where we are in the project. Because my pages are functionally complete, I'm now focusing on researching how to improve my pages. The first thing I started to research was how to strip the header and footer from the UIWebView donation page in order to help Max out. Like him, I was struggling to find a solution. The closest I could find was embedding javascript in an enablejavascript function using the WKWebView. I gave the info to Max to continue researching. Next I moved on to my bulletin page on the iOS device. I need to deal with links within the bulletin. I've researched adding a back button and also having the links open in safari. So far I haven't made a decision, but I'm going to continue researching and will then begin implementing the solution I find. Once I decide on a solution, I will move to the Android app and deal with links at that app. 
 
 ## Max Dimm
 
