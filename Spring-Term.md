@@ -3,3 +3,5 @@
 [Week 2](https://github.com/ikaikastine/capstone-cs461/wiki/Week-2-Spring)
 
 [Week 3](https://github.com/ikaikastine/capstone-cs461/wiki/Week-3-Spring)  
+
+[Week 4](https://github.com/ikaikastine/capstone-cs461/wiki/Week-4-Spring)  
