@@ -14,5 +14,6 @@ This upcoming week (at least before May 1) I have a few goals in mind:
 
 
 ## Max Dimm
+Ok, this was a big week and a lot was done on my end and in general on the app (well duh its the week of the code freeze). I got the sermons page fixed so that the scrolling issue is no longer a thing which was a big relief. I was able to implement the button to watch the past sermons fairly smoothly which was very pleasing as it works just as I wanted it to. Now its on to keep working on bug fixes wherever we see them existing. I've fixed the scrolling on the donations page (simmilar process to fixing the video scrolling) and added readme pages to both the android and ios folders. Other QOL things i'd like to fix are adding loading wheels to some of the pages if possible and helping make sure the app stays locked upright. 
 
 ## Kevin Stine
