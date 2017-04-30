@@ -4,5 +4,6 @@ This week began cleaning up some of the code for my bulletin page. This included
 In the next week I am going to help work on the XML Parser on Android to get that finished. Because of the May 1 deadline, I'm going to do my best to work a lot on the project to get it completed and ready to test. Testing will more than likely take place after the May 1 deadline but before expo. 
 
 ## Max Dimm
+This week I was able to get the sermons page up and working. The functionality is there but I'm currently having issues with getting the video to fit in the window I have created for it. I spent a lot of time working on resizing the video and the window but no matter what I do it seems there will always be a scrolling option which I would like to avoid. From this point I am looking to fix that issue and have a button implemented that will give users the ability to watch past sermons. From there I can start helping fix other small issues the app may be having.
 
 ## Kevin Stine
