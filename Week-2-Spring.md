@@ -3,5 +3,6 @@ This week I made progress both on the iOS and Android app. On the iOS app I adde
 
 On the Android app I got the base files ready for the Events page, which Kevin will take from there. I found a good resource for an XML Parser and got the layout coded as well. This next week I am waiting to hear from our client on a question about their LiveStream account. According to my research, we may be able to access the LiveStream API and with our client's secret key we could pull the most recent video (past event) to display on the app. Currently the video playing is hard coded. I've contacted the client and she is checking with the web developer. 
 ## Max Dimm
+This week I dont have a ton to report on because I did not get a ton done. I was able to find a guide online that was exactly what I was looking for. I had a lot of school work I had put off and ended up not spending a ton of time on the app. I began working on implementing the steps I found in the guide but did not finish. The app was not building at the time which was concerning but I was confident in my ability to get it to work without too much struggle.
 
 ## Kevin Stine
